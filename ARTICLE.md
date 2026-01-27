@@ -4,3 +4,7 @@ I consider Diff.blog interesting because it gives a gist of technical decision-m
 
 # Proof Reading
 Article checked for typos
+
+Edit done by Ryan Opande
+
+The diff.blog is interesting. I have learnt a new thing about traditional tech news from it. 
